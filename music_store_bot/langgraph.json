@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "music_store_bot": "./main.py:app"
+  },
+  "env": "../.env"
+}

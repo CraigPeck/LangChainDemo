@@ -1,0 +1,9 @@
+langgraph
+langgraph-checkpoint-sqlite
+langchain
+langchain-anthropic
+langsmith
+langchain-community
+python-dotenv
+pytest
+pytest-asyncio
